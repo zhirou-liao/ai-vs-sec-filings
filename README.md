@@ -10,7 +10,7 @@ I tested how often an AI assistant gets company financial figures right, by chec
 
 **Main finding:** all 16 errors came when the model was not allowed to say it did not know. Most of them were close enough to the real figure to look right.
 
-**How it works:** `ai_vs_filings_v2.ipynb` pulls reported figures from the SEC's free data service, stores them in SQLite, and uses SQL to score each answer. I checked six of the reported figures by hand against the 10-Ks and found and fixed one error in my answer key.
+**How it works:** `ai_vs_filings.ipynb` pulls reported figures from the SEC's free data service, stores them in SQLite, and uses SQL to score each answer. I checked six of the reported figures by hand against the 10-Ks and found and fixed one error in my answer key.
 
 **Limits:** one model (Claude Opus 5.6), one run, 50 questions per round. This is a small test, not a general accuracy rate.
 
